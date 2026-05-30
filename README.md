@@ -21,5 +21,3 @@ This project is a dynamic web application developed using the LAMP stack.
 3. Import database
 4. Run project on localhost
 
-## Screenshots
-(Add screenshots here)
